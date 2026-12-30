@@ -1,0 +1,15 @@
+tri.obj: result=0 meshes=1 mesh_instances=1 materials=1 images=0
+  mesh 0: vertices=3 indices=3 bounds=(0,0,0)-(1,1,0)
+  material 0: name='red' albedo=(1,0,0,1) roughness=0 metallicity=0
+tri.glb: result=0 meshes=1 mesh_instances=2 materials=2 images=0
+  mesh 0: vertices=3 indices=3 bounds=(0,0,0)-(1,1,0)
+  material 0: name='Material0' albedo=(0.5,0.25,0.125,1) roughness=0.75 metallicity=0
+  material 1: name='steel' albedo=(0.1,0.2,0.3,1) roughness=0.2 metallicity=1
+tri.gltf: result=0 meshes=1 mesh_instances=2 materials=2 images=0
+  mesh 0: vertices=3 indices=3 bounds=(0,0,0)-(1,1,0)
+  material 0: name='Material0' albedo=(0.5,0.25,0.125,1) roughness=0.75 metallicity=0
+  material 1: name='steel' albedo=(0.1,0.2,0.3,1) roughness=0.2 metallicity=1
+px.hdr: result=0 meshes=0 mesh_instances=0 materials=0 images=1
+  image 0: 2x1 channels=4 bytes_per_channel=4 data=32
+missing.glb: result=2 meshes=0 mesh_instances=0 materials=0 images=0
+tri.xyz: result=2 meshes=0 mesh_instances=0 materials=0 images=0
